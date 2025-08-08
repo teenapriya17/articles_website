@@ -1,0 +1,57 @@
+.start1{
+    background-color: #225db0;
+    height: 100vh;
+    width: 50vw;
+}
+.text1{
+    color: white;
+}
+.para1{
+    color: white;
+}
+.startingtext{
+    padding: 90px;
+}
+.card1{
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    height: 150px;
+    width: 250px;
+    margin-left: 60px;
+    border-radius: 10px;
+}
+.cards1{
+    margin-top: 30px;
+}
+.start2{
+    background-color: #225db0;
+    height: 100vh;
+    width: 50vw;
+}
+.carousel1{ 
+    height: 40vh;
+    width: 45vw;
+    margin-left:30px;
+}
+.head2{
+    color: white;
+    padding: 45px;
+    margin-top: 30px;
+}
+.list{
+    list-style-type: disc;
+    color: white;
+}
+.list1{
+    margin-left: 20px;
+}
+.button1{
+    text-align: center;
+}
+.button11{
+    background-color:#225db0;
+    color:white;
+    border-color:white;
+    border-width: 1px;
+}
